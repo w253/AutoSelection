@@ -1,0 +1,59 @@
+mode: null
+output_dir: null
+runtime:
+  device_type: null
+  devices: []
+scoring:
+  sae_path: null
+  sample_top_k: null
+  device: null
+  sae_token_batch_size: null
+  varentropy_token_chunk_size: null
+  sae_max_length: null
+operators: []
+search:
+  agent:
+    proposals_per_round: null
+    semdedup_clusters: null
+    cache_bytes: null
+    similarity_block_size: null
+    tool_limits:
+      inspect_recipe: null
+      inspect_distribution: null
+  max_evaluations: null
+  n_lhs_seeds: null
+  stagnation_patience: null
+  min_viable_samples: null
+  k_exploration: null
+llm:
+  max_attempts: null
+  base_url: null
+  model: null
+  api_key_env: null
+  enable_thinking: null
+  timeout_seconds: null
+  temperature: null
+  top_p: null
+  max_tokens: null
+  thinking_budget: null
+  reasoning_effort: null
+evaluation:
+  batch_size: null
+  engine:
+    tensor_parallel_size: null
+    max_model_len: null
+    enforce_eager: null
+  generation:
+    max_tokens: null
+    temperature: null
+    top_p: null
+  backend: null
+data:
+  sources: []
+  limit: null
+  all: null
+seed: null
+training_config: null
+benchmarks:
+  main: []
+  ood: []

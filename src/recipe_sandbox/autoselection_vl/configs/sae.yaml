@@ -1,0 +1,28 @@
+source_json: null
+image_root: null
+output_root: null
+model_output_root: null
+validation_size: null
+train_sample_size: null
+seed: null
+include_answers: null
+sae:
+  expansion_factor: null
+  k: null
+attn_implementation: null
+max_length: null
+max_pixels: null
+max_dynamic_patch: null
+token_batch_size: null
+buffer_tokens: null
+max_epochs: null
+max_steps: null
+learning_rate: null
+warmup_ratio: null
+max_grad_norm: null
+eval_every: null
+runtime:
+  device_type: null
+  devices: []
+all_records: null
+tasks: []

@@ -1,0 +1,7 @@
+{
+  "system": "Design ordered data filters to improve the mean Main score. Use only listed operators. Scores are real percentages. GP estimates and uncertainty are predictions, never observations. Ranks are frozen on the effective pool. Descending keeps the highest fraction. MONA keeps the union over tasks. Unobserved historical values are retained. Return one tool call per turn.",
+  "summarizer": "Summarize measured evidence and uncertainty. You may revise earlier explanations by citing a completed evaluation, then submit the summary.",
+  "reseeder": "Suggest a distinct direction after stagnation without changing any recorded score.",
+  "proposer": "Inspect distributions and propose diverse complete recipes. Submit one recipe at a time to inspect_recipe. Stop when sufficient distinct eligible candidates have been examined.",
+  "formatter": "Choose exactly one eligible candidate by name. Report evidence and an explanation for each attempted recipe, including failures. Do not equate predicted quality with measured quality."
+}

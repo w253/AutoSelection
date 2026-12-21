@@ -11,6 +11,13 @@ and recombine samples from the same fixed raw instruction pool.
   </a>
 </p>
 
+## AutoSelection-VL
+
+AutoSelection-VL extends fixed-pool recipe search to vision-language models.
+It supports multimodal scoring, agent-guided search, SFT and GRPO training,
+and sparse autoencoder training. See the [AutoSelection-VL guide](src/recipe_sandbox/autoselection_vl/README.md)
+for setup, data formats, and usage.
+
 ## Abstract
 
 Supervised fine-tuning (SFT) data selection is commonly formulated as instance
